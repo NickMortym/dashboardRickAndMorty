@@ -1,0 +1,20 @@
+{
+  "name": "dashboard-rick-and-morty",
+  "version": "1.0.0",
+  "description": "Dashboard de personagens e episódios usando a Rick and Morty API",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Nicolas de Almeida Galiza",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
