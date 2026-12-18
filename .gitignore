@@ -1,0 +1,25 @@
+# Dependências instaladas
+node_modules/
+
+# Arquivos gerados (builds)
+public/build/
+dist/
+
+# Caches e temporários
+.cache/
+tmp/
+*.tmp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Configurações locais
+.env
+.env.*
+.vscode/
+.idea/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
